@@ -1,9 +1,9 @@
-## Welcome to the gsg-women-crash-course wiki!
+Welcome to the gsg-women-crash-course wiki!
 
-## Every session/week we will introduce a topic:
+## Every session/week we will introduce a new topic:
 
 1. Sessions will be interactive and pop-quizes should be expected.
 2. You will be handed a take-home assignment that you should deliver by Thursday of each week.
 
-Send your assignment to the email address: 
+Send your assignment to the email address:<br> 
 woman.crash.course@gmail.com
