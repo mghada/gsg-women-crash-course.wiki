@@ -14,4 +14,4 @@
 |W 05 24/08|Arrays          |  Array methods: forEach(), .map(), .filter(), .reduce(), .sort(), etc..|
 |W 06 31/08|**DOM**<br>* What is DOM, Why we need it?<br>How to find html element|**DOM**<br>* How to change the html element<br>* How to add event handlers<br>* Week project: make a page that has 10 inputs and two buttons one field for the result|
 |W 07 7/09| **DOM**<br>* Review the last session|**DOM**<br> * How to add and delete elements<br> Timing in JS<br>* Week project: make a timer|
-|W 08 14/09|          |               |
+
