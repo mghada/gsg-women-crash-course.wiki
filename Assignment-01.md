@@ -13,4 +13,4 @@ Check out the website design here: [Fusion: Digital Travel Agency](https://www.b
 
 ***
 
-Submit your work by **5:00pm - Thursday 1/08 to this email address: woman.crash.course@gmail.com
+Submit your work by **5:00pm - Thursday 1/08** to this email address: woman.crash.course@gmail.com
