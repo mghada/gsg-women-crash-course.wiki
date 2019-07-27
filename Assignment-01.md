@@ -1,8 +1,3 @@
-Welcome to the gsg-women-crash-course wiki! 
-
-***
-
-
 # Create your first Website: 
 Check out the website design here: [Fusion: Digital Travel Agency](https://www.behance.net/gallery/44612791/Fusion-Travel-Agency-FreeBie)
 
