@@ -4,6 +4,5 @@ Welcome to the gsg-women-crash-course wiki!
 
 1. Sessions will be interactive and pop-quizes should be expected.
 2. You will be handed a take-home assignment that you should deliver by Thursday of each week.
-
-Send your assignment to the email address:<br> 
+3. Send your assignment to the email address:<br> 
 woman.crash.course@gmail.com
